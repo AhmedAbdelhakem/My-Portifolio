@@ -1,0 +1,190 @@
+{
+  "person": {
+    "name": "Ahmed Abdelhakeem",
+    "location": "Cairo, Egypt · Open to relocation",
+    "email": "ahmedabdelhakem199@gmail.com",
+    "phone": "+20 110 474 2253",
+    "linkedin": "linkedin.com/in/ahmed-abdelhakeem-5147aa1b6",
+    "github": "github.com/AhmedAbdelhakem"
+  },
+  "variants": {
+    "m": {
+      "headline": "Flutter Developer | Mobile (iOS & Android)",
+      "summary": "Flutter developer with 2.5 years of professional experience building production apps for iOS and Android. Sole developer of an offline-first field photography app for an outdoor-advertising monitoring company, with native Swift/Kotlin camera code, GPS and orientation tracking and resumable media uploads, and of the Laravel/React platform behind it. Works with AI coding agents inside a spec-, test- and review-driven process.",
+      "skills": [
+        [
+          "Mobile",
+          "Flutter, Dart, Provider, Riverpod, get_it, go_router, Freezed, Dio, Bloc"
+        ],
+        [
+          "Native & device",
+          "Swift, Kotlin/Java platform channels, AVFoundation, CameraX, GPS & compass, background media access"
+        ],
+        [
+          "Offline & data",
+          "Drift/SQLite, Hive, offline upload queues, resumable multipart uploads"
+        ],
+        [
+          "Services",
+          "Firebase (Auth, Cloud Messaging, Remote Config), Google & Apple sign-in, Google Maps, Cloudflare R2/S3"
+        ],
+        [
+          "Release & quality",
+          "TestFlight, Codemagic, GitHub Actions, flutter_test (2,200+ tests on one app)"
+        ],
+        [
+          "Backend",
+          "Laravel, PHP, Node.js, Next.js, REST APIs, PostgreSQL, Socket.IO"
+        ],
+        [
+          "AI-assisted engineering",
+          "Claude Code, Codex, MCP: written spec, agreed plan, test-first work, independent review"
+        ]
+      ]
+    },
+    "f": {
+      "headline": "Full-Stack Developer | Flutter · Laravel · React",
+      "summary": "Full-stack developer with 2.5 years of professional experience. Sole developer of an outdoor-advertising monitoring company's Laravel/React operations platform, which ingests tens of thousands of field photos a month and runs an AI-assisted review workflow, and of the Flutter field app that feeds it. Also builds Next.js APIs and multi-tenant SaaS. Works with AI coding agents inside a spec-, test- and review-driven process.",
+      "skills": [
+        [
+          "Backend",
+          "PHP 8.4, Laravel 13, Livewire, Filament, Node.js, Express, Next.js API routes, Prisma, REST, webhooks, queues, Socket.IO, Reverb"
+        ],
+        [
+          "Frontend",
+          "React 19, TypeScript, Inertia, Next.js, Tailwind CSS, shadcn/ui, Zustand, TanStack Query/Table"
+        ],
+        [
+          "Mobile",
+          "Flutter, Dart, Riverpod, Provider, Drift/SQLite, Swift/Kotlin platform channels, Firebase"
+        ],
+        [
+          "Data",
+          "PostgreSQL/PostGIS, MySQL, Supabase, SQLite; indexing and query tuning"
+        ],
+        [
+          "Cloud & DevOps",
+          "Cloudflare R2/S3, Docker, GitHub Actions, Vercel, Render, Laravel Forge, DNS/TLS"
+        ],
+        [
+          "Security & quality",
+          "RBAC, 2FA/passkeys, audit logs, rate limits; Pest, Vitest, PHPStan, flutter_test"
+        ],
+        [
+          "AI-assisted engineering",
+          "Claude Code, Codex, MCP: written spec, agreed plan, test-first work, independent review"
+        ]
+      ]
+    }
+  },
+  "experience": [
+    {
+      "title": "Flutter & Frontend Developer",
+      "company": "INSITE OOH",
+      "period": "Mar 2025 – Present",
+      "projects": [
+        {
+          "name": "Field photography app for billboard monitoring",
+          "meta": "Flutter · iOS & Android · Sole developer · May 2025 – Dec 2026",
+          "bullets": [
+            "Grew the app from a 2025 Google Drive uploader into an offline-first field tool (about 640 commits), with a Drift/SQLite upload queue, retries and resumable 8 MiB multipart video uploads.",
+            "Added background pickup of photos and videos shot with the phone camera. Originals upload untouched with EXIF, each matched to a 1 Hz GPS route and 10 Hz orientation log.",
+            "Designed a photo-placement method that located all 2,095 photos in a replayed field dataset (largest calculated margin 23 m), after explaining each of 473 earlier failures.",
+            "Fixed iPhone crashes during capture by reading Jetsam memory logs (2,098 MB process limit) and cutting capture memory. Extended native camera code in Swift and Kotlin/Java: AE/AF lock, 16:9, volume-button shutter.",
+            "Shipped Arabic/English RTL localisation, Google/Apple/email sign-in with admin approval, in-app account deletion and Remote Config feature flags. Distributed through TestFlight.",
+            "Grew the automated test suite from 21 to more than 2,200 tests in six months."
+          ]
+        },
+        {
+          "name": "Web operations platform for field media and AI review",
+          "meta": "Laravel · React · Sole developer · Aug – Dec 2026",
+          "bullets": [
+            "Built the platform that ingests the field app's media: 83,563 photos and 683 videos in November 2026, with 686 commits and 87 merged pull requests in five months.",
+            "Integrated an external AI recognition service through batch jobs, signed webhooks and an event feed. Built the review workflow: road-by-road review on a map, manual crop and multi-reviewer assignment.",
+            "Cut dashboard map load from about 31 s to under 1 s (14k billboards, 60k captures) and a production road ZIP export from 24.7 s to 7.5 s (994 photos), through indexing, caching and background jobs.",
+            "Built a drive-like media library on Cloudflare R2: signed and multipart uploads, browser-side ZIP for large downloads, HEIC/MOV previews, and Excel and Google Drive exports.",
+            "Secured admin access with custom roles, region scoping, an audit log, 2FA/passkeys and per-account login limits. Backed by more than 3,000 automated tests (Pest, Vitest) and PHPStan."
+          ]
+        },
+        {
+          "name": "Maintenance ticket system for digital billboard screens",
+          "meta": "Flutter · Next.js · Prisma · Jul 2026",
+          "bullets": [
+            "Built it alone in 17 days: an Arabic-first Flutter app for reporters, technicians and managers (Riverpod, clean architecture), plus a Next.js REST API (30 route files) and admin dashboard.",
+            "Added real-time ticket updates over Socket.IO, FCM push and WhatsApp group notifications, and JWT auth with rotating refresh tokens. Covered by 424 automated test cases."
+          ]
+        },
+        {
+          "name": "Company news website rebuild (v3)",
+          "meta": "Laravel Livewire · Tailwind CSS · Apr 2025 – Apr 2026",
+          "bullets": [
+            "Rebuilt the company's industry news site in Laravel Livewire: article pages, a brand and agency directory, an audio section with a WaveSurfer.js player, dark mode, and a static HTML hand-off version."
+          ]
+        },
+        {
+          "name": "Other work",
+          "meta": "",
+          "bullets": [
+            "Integrated the Kashier payment gateway on a company website and built a billboard inventory map (Leaflet.js) and an interactive 2D/3D map (MapLibre, model-viewer).",
+            "Traced a forms-service outage to a missing DNS record and an expired TLS certificate."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Flutter & Frontend Developer",
+      "company": "INSITE OOH",
+      "period": "Mar 2023 – Dec 2023",
+      "projects": [
+        {
+          "name": "",
+          "meta": "",
+          "bullets": [
+            "Developed Flutter screens and responsive web pages (HTML, Tailwind CSS) for the company's products."
+          ]
+        }
+      ]
+    }
+  ],
+  "freelance": [
+    {
+      "name": "WhatsApp campaign SaaS for a client",
+      "meta": "Laravel · React · Node.js · Oct – Nov 2026",
+      "bullets": [
+        "Built a multi-tenant campaign platform alone: QR number linking, Excel/CSV import with column mapping, scheduling, pacing and retries enforced by server-side state machines, and per-recipient delivery and read tracking.",
+        "Added teams with several numbers and per-number permissions, client reports, 2FA/passkeys, and a Node.js messaging service behind a gateway interface. Covered by 261 automated tests.",
+        "Built a multi-tenant campaign platform alone: Excel/CSV import, scheduling and retries enforced by server-side state machines, delivery and read tracking, teams and a Node.js messaging service. Covered by 261 tests."
+      ]
+    }
+  ],
+  "personal": [
+    {
+      "name": "Salary & Expense Tracker",
+      "stack": "Flutter, Bloc, Hive",
+      "t": "Offline app with category charts, reminders and a v1.0 release.",
+      "link": "github.com/AhmedAbdelhakem/Salary-expense-tracker"
+    },
+    {
+      "name": "Newsletter Builder",
+      "stack": "React, Editor.js, Node.js",
+      "t": "Block-based email editor with live preview, undo/redo and email-safe HTML export."
+    },
+    {
+      "name": "Chart Designer",
+      "stack": "Next.js, TypeScript, Zustand, visx",
+      "t": "Visual chart editor with undo/redo, IndexedDB autosave and CSV/JSON import."
+    },
+    {
+      "name": "AI Video Upscaler",
+      "stack": "Python, Real-ESRGAN, FFmpeg",
+      "t": "Windows tool that upscales video to 4K on a local GPU, with zero timestamp error across 4,762 frames."
+    }
+  ],
+  "education": "B.Sc. Computer Science, Higher Technological Institute, Egypt, 2023",
+  "languages": "Arabic (native), English (professional working proficiency)",
+  "site_facts": {
+    "commits_2025_2026": "1,754",
+    "prs_merged_2026": "91",
+    "source": "GitHub API, default branches, public and private repos, 2025-2026; see profile.md:49"
+  }
+}
