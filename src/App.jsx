@@ -1,30 +1,24 @@
-import { useState } from 'react';
-import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import About from './components/About';
-import Experience from './components/Experience';
-import Projects from './components/Projects';
-import Footer from './components/Footer';
-import Preloader from './components/Preloader';
+import Nav from './components/Nav.jsx'
+import Hero from './components/Hero.jsx'
+import LayersSection from './components/LayersSection.jsx'
+import Numbers from './components/Numbers.jsx'
+import Story from './components/Story.jsx'
+import Work from './components/Work.jsx'
+import Contact from './components/Contact.jsx'
 
-function App() {
-  const [isLoading, setIsLoading] = useState(true);
-
+export default function App() {
   return (
-    <div className="bg-black min-h-screen">
-      {isLoading && <Preloader onComplete={() => setIsLoading(false)} />}
-      <div className={`transition-opacity duration-1000 ${isLoading ? 'opacity-0 h-0 overflow-hidden' : 'opacity-100'}`}>
-        <Navbar />
-        <main>
-          <Hero />
-          <About />
-          <Experience />
-          <Projects />
-          <Footer />
-        </main>
-      </div>
-    </div>
-  );
+    <>
+      <a href="#main" className="skip-link">Skip to content</a>
+      <Nav />
+      <main id="main">
+        <Hero />
+        <LayersSection />
+        <Numbers />
+        <Story />
+        <Work />
+      </main>
+      <Contact />
+    </>
+  )
 }
-
-export default App;
