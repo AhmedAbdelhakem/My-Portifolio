@@ -1,79 +1,32 @@
-# Ahmed Abdelhakeem Portfolio
+# Ahmed Abdelhakeem, portfolio
 
-A modern, high-performance portfolio website built with **React**, **Vite**, **Tailwind CSS v4**, and **GSAP**. The design features a sleek black-and-white aesthetic, continuous video backgrounds, and smooth scroll-triggered animations.
+"One developer. Every layer." A one-page portfolio that shows the layers of a product
+(phone app, interface, API, database, cloud) and the products I built across them.
 
-## 🚀 Tech Stack
+Live: https://ahmed-abdelhakeem.kesug.com (primary) and https://my-portifolio-umber-eight.vercel.app
 
-- **Framework**: [React](https://react.dev/)
-- **Build Tool**: [Vite](https://vitejs.dev/)
-- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
-- **Animations**: [GSAP](https://greensock.com/gsap/) (ScrollTrigger)
-- **Icons**: [React Icons](https://react-icons.github.io/react-icons/)
+## Stack
 
-## ✨ Key Features
+React 19, Vite 7, Tailwind CSS 4, self-hosted Archivo and Inter variable fonts. The 3D layer stack is plain CSS 3D.
+The page is prerendered at build time, so the full content is in the first HTML response.
 
-### 🎥 Hero Section
-- **Dynamic Background**: Continuous, looping 3D liquid sphere video (`3d-liquid-magic-sphere.mp4`).
-- **Text Reveal**: Advanced character-level staggered reveal animation triggered by scroll.
-- **Scroll Indicator**: Animated scroll prompt guiding users to explore further.
+## Commands
 
-### 🎨 Clean & Modern Design
-- **Theme**: Minimalist Black & White (Dark Mode default).
-- **Typography**: Fluid typography using precision `clamp()` values. Text scales seamlessly from small mobile devices (320px) to large 4K screens.
-- **Glassmorphism**: Subtle glass effects on the Navbar for a premium feel.
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Dev server |
+| `npm run build` | Client build, SSR build, prerender into `dist/index.html`, then the content test |
+| `npm run preview` | Serve `dist/` locally |
+| `npm run lint` | ESLint, no warnings allowed |
+| `npm test` | Content test against the last build |
+| `npm run sync` | Refresh `src/content/cv-snapshot.json` and the CV PDF from the CV source folders next to this repo |
 
-### 🏗️ Architecture
-- **Clean Architecture**: separation of concerns.
-- **`src/constants/index.js`**: Single source of truth for all static content (Nav Links, Hero Text, Project Data, Contact Info).
-- **Component-Based**: Modular, reusable components (`Hero`, `Navbar`, `About`, `Projects`, `Footer`).
+## Content
 
-### 📱 Responsive Layout
-- **Mobile First**: Fully optimized for small screens (iPhone SE+) up to large desktop monitors.
-- **Adaptive Grid**: Projects and Footer layouts automatically adjust columns based on viewport size.
+All copy lives in `src/content/site.js`. Every number on the page must appear in `src/content/cv-snapshot.json`
+(or in `src/content/figures.js` with the parts it sums), and `tests/content.test.mjs` fails the build otherwise.
 
-## 📂 Project Structure
+## Releasing
 
-```bash
-src/
-├── assets/          # Images, Videos, Fonts
-├── components/      # UI Components (Hero, Navbar, Footer, etc.)
-├── constants/       # Static Data (Clean Architecture)
-│   └── index.js     # Centralized content file
-├── index.css        # Global Styles & Tailwind @theme configuration
-├── App.jsx          # Main Application Component
-└── main.jsx         # Entry Point
-```
-
-## 🛠️ Setup & Installation
-
-1.  **Clone the repository**
-    ```bash
-    git clone https://github.com/yourusername/portfolio.git
-    cd portfolio
-    ```
-
-2.  **Install dependencies**
-    ```bash
-    npm install
-    ```
-
-3.  **Run the development server**
-    ```bash
-    npm run dev
-    ```
-
-4.  **Build for production**
-    ```bash
-    npm run build
-    ```
-
-## 🔄 Recent Updates
-
-- **Hero Animation**: Refined entrance animation to use character-level staggering for a cinematic "typing" effect.
-- **Mobile Optimization**: Fine-tuned font sizes and spacing for smaller devices (iPhone SE, etc.) using `clamp` and `white-space` utilities.
-- **Refactoring**: Converted all inline styles to Tailwind CSS utility classes.
-- **Data Extraction**: Moved all hardcoded text to `src/constants/index.js` for easy maintenance.
-
----
-
-**Designed & Developed by Ahmed Abdelhakeem**
+Vercel deploys `main`. kesug is uploaded by hand: see `docs/release-kesug.md`.
+The design for this version is in `docs/designs/portfolio-v4-phase1.md`.
